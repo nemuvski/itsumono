@@ -2,7 +2,7 @@
   "compilerOptions": {
     "target": "ESNext",
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "lib": ["dom", "esnext"],
     "strict": true,
     "noEmit": false,
@@ -10,12 +10,10 @@
     "allowJs": true,
     "allowSyntheticDefaultImports": true,
     "declaration": true,
-    "downlevelIteration": true,
     "emitDeclarationOnly": false,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "removeComments": false,
-    "isolatedModules": false,
-    "baseUrl": "."
+    "isolatedModules": false
   }
 }
